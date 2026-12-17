@@ -6,6 +6,9 @@ import { defineConfig } from "vite";
 const root = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
+  // Project Pages serves the showcase at /stone-and-light-ui/.
+  // Local `vite` keeps a relative base unless the workflow sets VITE_BASE.
+  base: process.env.VITE_BASE || "./",
   plugins: [react()],
   resolve: {
     alias: [
