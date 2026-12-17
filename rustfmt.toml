@@ -1,0 +1,2 @@
+# Stable rustfmt. Generated theme_gen.rs is written so rustfmt does not need to wrap it.
+edition = "2021"

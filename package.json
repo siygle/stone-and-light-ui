@@ -1,0 +1,19 @@
+{
+  "name": "stone-and-light-ui",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Stone & Light UI (永康光石) — design tokens shared by React and GPUI.",
+  "workspaces": [
+    "packages/react",
+    "examples/react-showcase"
+  ],
+  "scripts": {
+    "generate": "node tokens/generate.mjs",
+    "generate:check": "node tokens/generate.mjs --check",
+    "typecheck": "npm run typecheck -w @stone-and-light/react",
+    "showcase:build": "npm run build -w @stone-and-light/react && npm run build -w @stone-and-light/showcase",
+    "test": "npm test -w @stone-and-light/react",
+    "build": "npm run build -w @stone-and-light/react",
+    "showcase": "npm run dev -w @stone-and-light/showcase"
+  }
+}
