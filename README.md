@@ -2,6 +2,8 @@
 
 跨平台設計系統。同一份 `tokens/tokens.json` 產生 **React（TypeScript + CSS）** 與 **GPUI（Rust）** 的主題，讓白晝與夜色在網頁和原生介面上保持 1:1。
 
+**線上互動預覽：** [https://siygle.github.io/stone-and-light-ui/](https://siygle.github.io/stone-and-light-ui/)
+
 視覺來自真耶穌教會永康教會的日間與夜間建築：尖拱窗框、灰色文化石牆、垂直的青藍色反射玻璃塔、酒紅尖塔屋面與雉堞女兒牆；入夜後是琥珀色洗牆壁燈，以及嵌入花崗石台階的方形踏階燈。
 
 ## 視覺原則
