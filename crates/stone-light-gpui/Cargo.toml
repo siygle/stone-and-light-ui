@@ -1,0 +1,12 @@
+[package]
+name = "stone-light-gpui"
+version = "0.1.0"
+edition = "2021"
+description = "Stone & Light UI (永康光石) components for GPUI"
+publish = false
+
+[dependencies]
+gpui = "0.3"
+
+[dev-dependencies]
+gpui_platform = { version = "0.3", features = ["wayland", "x11"] }
